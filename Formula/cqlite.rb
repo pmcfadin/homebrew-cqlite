@@ -8,27 +8,27 @@ class Cqlite < Formula
   desc "Local Apache Cassandra SSTable reader CLI"
   homepage "https://github.com/pmcfadin/cqlite"
   license "Apache-2.0"
-  # version is scanned from the release URL path (v0.19.0); see Homebrew audit.
+  # version is scanned from the release URL path (v0.19.1); see Homebrew audit.
 
   on_macos do
     on_arm do
-      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.0/cqlite-aarch64-apple-darwin.tar.gz"
-      sha256 "72983e7586aed587cc43f1d35697f48ce4c3d2aa1e93756159a4022fd654b213"
+      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.1/cqlite-aarch64-apple-darwin.tar.gz"
+      sha256 "935a9756fa60ab059cf64cd66bff7859c4fd1d6224dd9ceaed23746c19905ef3"
     end
     on_intel do
-      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.0/cqlite-x86_64-apple-darwin.tar.gz"
-      sha256 "c463a19ccf4fadd28e088381f2aa7d9ea8a327dd3d274503c30a01309a894a27"
+      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.1/cqlite-x86_64-apple-darwin.tar.gz"
+      sha256 "8aedd7608b158c31b893423c8ad4f841ad200ac3a0df4f36445f4bc4c89ec4a1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.0/cqlite-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "36e3cb08a048e2185f67f3bbc13c73ac6231f7e6e0707edcd1c6fa5a8bc6a427"
+      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.1/cqlite-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "32d2a0c950d3859e0ebd074c033189052d15785a6edfd0764998d137f33b5363"
     end
     on_intel do
-      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.0/cqlite-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "db57b80187c7bdcd7c16357e71e30485b232817777af6ab2d91f4f3c172e9474"
+      url "https://github.com/pmcfadin/cqlite/releases/download/v0.19.1/cqlite-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1a561a676a091a6b93ce01be49f9000c03d5b89ca9020e00c795032169d03a53"
     end
   end
 
